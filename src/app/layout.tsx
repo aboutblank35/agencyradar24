@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://agencyradar24.com"),
   title: "AgencyRadar24 — Wettbewerbsanalyse für Agenturen",
   description:
     "Automatisierte Wettbewerbsanalyse für Marketing-, PR- und Digital-Agenturen im DACH-Raum. Trackt Konkurrenz auf Social Media, Jobportalen, Awards und News.",
