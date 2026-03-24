@@ -26,11 +26,11 @@ export default function Impressum() {
               Angaben gemäß § 5 TMG
             </h2>
             <p>
-              Max Mustermann
+              Can Atak
               <br />
-              Musterstraße 1
+              Bartelsstraße 43
               <br />
-              12345 Musterstadt
+              20357 Hamburg
               <br />
               Deutschland
             </p>
@@ -41,21 +41,7 @@ export default function Impressum() {
               Kontakt
             </h2>
             <p>
-              Telefon: +49 (0) 123 456789
-              <br />
-              E-Mail: kontakt@agencyradar24.com
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-lg font-semibold text-foreground mb-3">
-              Umsatzsteuer-ID
-            </h2>
-            <p>
-              Umsatzsteuer-Identifikationsnummer gemäß § 27 a
-              Umsatzsteuergesetz:
-              <br />
-              DE 123 456 789
+              E-Mail: can.atak@live.de
             </p>
           </section>
 
@@ -64,11 +50,11 @@ export default function Impressum() {
               Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV
             </h2>
             <p>
-              Max Mustermann
+              Can Atak
               <br />
-              Musterstraße 1
+              Bartelsstraße 43
               <br />
-              12345 Musterstadt
+              20357 Hamburg
             </p>
           </section>
 
